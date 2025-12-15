@@ -1,0 +1,29 @@
+random_seed: 123
+rounds_per_match: 20
+
+payoffs:
+  T: 5
+  R: 3
+  P: 1
+  S: 0
+
+ollama:
+  base_url: "http://127.0.0.1:11434"
+  model: "mistral"
+  temperature: 0.7
+  seed: 42
+  timeout: 20
+  history_window: 5
+
+llm_profiles:
+  - empathique
+  - calculateur
+  - rancunier
+
+coded_strategies:
+  - always_cooperate
+  - always_defect
+  - tit_for_tat
+  - grim_trigger
+  - random
+  - pavlov
